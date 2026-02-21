@@ -44,7 +44,8 @@ pip --version
 TextSummarizer/
 ├── summarizer.py       # Main application
 ├── requirements.txt    # Python dependencies
-├── .env                # Your API key (you fill this in — never share it)
+├── .env.example        # Template for environment variables (safe to share)
+├── .env                # Your API key (you create this — never share it)
 └── README.md           # This file
 ```
 
@@ -75,9 +76,15 @@ This installs:
 - `google-generativeai` — Google's official Python SDK for Gemini
 - `python-dotenv` — reads your API key from the `.env` file
 
-### Step 4: Add your API key to the `.env` file
+### Step 4: Set up your `.env` file
 
-Open the `.env` file in any text editor (Notepad, VS Code, etc.) and replace the placeholder with your real API key:
+Copy the example file to create your own `.env`:
+
+```bash
+cp .env.example .env
+```
+
+Then open the `.env` file in any text editor (Notepad, VS Code, etc.) and replace the placeholder with your real API key:
 
 ```
 GEMINI_API_KEY=your_actual_key_here
