@@ -1,6 +1,11 @@
 # AI Text Summarizer
 
-A simple console application that summarizes text using Google's Gemini AI. Built for learning how to integrate an AI API into a Python program.
+A Python console application that summarizes any text using Google's Gemini AI. Paste or type text into the terminal and get a concise 3-5 sentence summary instantly.
+
+## Tech Stack
+- **Python 3.8+**
+- **Google Gemini API** (`google-generativeai` SDK)
+- **python-dotenv** for environment variable management
 
 ---
 
@@ -41,12 +46,14 @@ pip --version
 ## Project Structure
 
 ```
-TextSummarizer/
-├── summarizer.py       # Main application
-├── requirements.txt    # Python dependencies
-├── .env.example        # Template for environment variables (safe to share)
-├── .env                # Your API key (you create this — never share it)
-└── README.md           # This file
+ai-text-summarizer/
+├── summarizer.py         # Main interactive application
+├── summarizer_basic.py   # Beginner-friendly version with hardcoded example text
+├── requirements.txt      # Python dependencies
+├── .env.example          # Template for environment variables (safe to share)
+├── .env                  # Your API key (you create this — never share it)
+├── DEMO_SCRIPT.md        # Video demo walkthrough script
+└── README.md             # This file
 ```
 
 ---
@@ -55,16 +62,14 @@ TextSummarizer/
 
 ### Step 1: Download or clone the project
 
-Place all files in a folder, e.g. `D:\learnings\AI\TextSummarizer\`.
+```bash
+git clone https://github.com/mohitmail85/ai-text-summarizer.git
+cd ai-text-summarizer
+```
 
 ### Step 2: Open a terminal in that folder
 
-On Windows, you can:
-- Open Command Prompt or PowerShell
-- Navigate to the folder:
-  ```bash
-  cd D:\learnings\AI\TextSummarizer
-  ```
+Open a terminal in the project folder.
 
 ### Step 3: Install dependencies
 
